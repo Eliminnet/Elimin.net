@@ -1,0 +1,7 @@
+.footer {
+	min-height: 4rem;
+	width: 100%;
+	margin-bottom: 3rem;
+	background-color: var(--bg-dimmed);
+	border-top: 1px solid var(--hsl-primary-2);
+}

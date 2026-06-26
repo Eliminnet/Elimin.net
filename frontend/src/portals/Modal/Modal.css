@@ -1,0 +1,9 @@
+.modal-content {
+	width: 100%;
+	max-width: 1200px;
+	min-height: 100vh;
+	border-left: #eee solid 2px;
+	border-right: #eee solid 2px;
+	box-shadow: 0 0 75px #eee;
+	padding: 10px;
+}

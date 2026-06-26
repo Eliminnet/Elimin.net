@@ -1,0 +1,59 @@
+.medals {
+	display: flex;
+	height: 30rem;
+	flex-direction: row;
+	gap: 1rem;
+}
+
+.medals-achieved {
+	position: relative;
+	padding: 1rem;
+	display: flex;
+	flex-wrap: wrap;
+	flex: 3;
+	gap: 0.5rem;
+	overflow-y: auto;
+	overflow-x: hidden;
+	justify-content: space-evenly;
+
+	max-height: 100%;
+}
+
+.medals-details {
+	position: relative;
+	padding: 1rem;
+	flex: 1;
+}
+
+.medal {
+	position: relative;
+	cursor: pointer;
+	transition: transform 0.3s ease;
+}
+.medal:hover {
+	transform: translateY(-10%);
+}
+
+.medal-image {
+	height: 4rem;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	overflow: visible;
+}
+
+.medals-details-header {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.3rem;
+}
+
+.medal-active {
+	width: 7rem;
+	flex: 0;
+	aspect-ratio: 1 / 1;
+}
+
+.medals-details-footer {
+	text-align: center;
+}

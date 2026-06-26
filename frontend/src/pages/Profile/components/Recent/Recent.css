@@ -1,0 +1,11 @@
+.recents {
+	position: relative;
+	display: flex;
+	flex-direction: row;
+	gap: 0.5rem;
+	height: 14rem;
+	flex-wrap: nowrap;
+	overflow-x: auto;
+	overflow-y: hidden;
+	padding-bottom: 20px;
+}

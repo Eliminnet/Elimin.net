@@ -1,0 +1,162 @@
+:root {
+	--text: #eee;
+	--text-h: #08060d;
+	--border: #e5e4e7;
+	--code-bg: #f4f3ec;
+	--accent: #aa3bff;
+	--accent-bg: rgba(170, 59, 255, 0.1);
+	--accent-border: rgba(170, 59, 255, 0.5);
+	--social-bg: rgba(244, 243, 236, 0.5);
+	--shadow:
+		rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+	--sans: system-ui, "Segoe UI", Roboto, sans-serif;
+	--heading: system-ui, "Segoe UI", Roboto, sans-serif;
+	--mono: ui-monospace, Consolas, monospace;
+
+	font: 18px/145% var(--sans);
+	letter-spacing: 0.18px;
+	color-scheme: light dark;
+	color: var(--text-primary);
+	background: var(--bg);
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	overflow: hidden;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+
+	@media (max-width: 1100px) {
+		font-size: 16px;
+	}
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--text: #eee;
+		--text-h: #f3f4f6;
+		--border: #2e303a;
+		--code-bg: #1f2028;
+		--accent: #c084fc;
+		--accent-bg: rgba(192, 132, 252, 0.15);
+		--accent-border: rgba(192, 132, 252, 0.5);
+		--social-bg: rgba(47, 48, 58, 0.5);
+		--shadow:
+			rgba(0, 0, 0, 0.4) 0 10px 15px -3px,
+			rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+	}
+}
+
+body {
+	font-family:
+		Torus, Inter, "Helvetica Neue", Tahoma, Arial,
+		"Hiragino Kaku Gothic ProN", Meiryo, "Microsoft YaHei",
+		"Apple SD Gothic Neo", sans-serif;
+	font-weight: 600;
+	margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-weight: 500;
+	color: var(--text-primary);
+}
+
+h1 {
+	font-size: 56px;
+	letter-spacing: -1.68px;
+	margin: 32px 0;
+	@media (max-width: 1100px) {
+		font-size: 36px;
+		margin: 20px 0;
+	}
+}
+h2 {
+	font-size: 24px;
+	line-height: 118%;
+	letter-spacing: -0.24px;
+	margin: 0 0 8px;
+	@media (max-width: 1100px) {
+		font-size: 20px;
+	}
+}
+h3 {
+	font-size: 18px;
+	letter-spacing: -0.24px;
+	margin: 0;
+	line-height: 118%;
+}
+h4 {
+	font-size: 14px;
+	letter-spacing: -0.24px;
+	margin: 0;
+	line-height: 118%;
+}
+
+p {
+	font-size: 12px;
+	line-height: 110%;
+	margin: 0;
+}
+button,
+a {
+	text-decoration: none;
+	color: var(--text-primary);
+	border: none;
+}
+
+.card {
+	border-radius: 10px;
+	background-color: var(--hsl-primary-1);
+	border: 1px solid var(--hsl-primary-2);
+	box-shadow: 2px 2px 5px var(--shadow);
+}
+
+.card-header {
+	margin-bottom: 1.5rem;
+}
+
+.app-layout {
+	display: grid;
+	grid-template-columns: minmax(max-content, 12rem) 1fr;
+	grid-template-rows: 3rem 1fr;
+	height: 100vh;
+	height: 100dvh;
+
+	@media (max-width: 700px) {
+		grid-template-columns: 1fr;
+	}
+}
+
+.content {
+	display: flex;
+	flex-direction: column;
+	min-height: 100%;
+	position: relative;
+	grid-area: 2/2/3/3;
+	overflow-y: auto;
+}
+.content::after {
+	content: "";
+	position: fixed;
+	inset: 0;
+	background-image: url("/topography.svg");
+	filter: blur(3px);
+	z-index: -1;
+
+	@media (prefers-color-scheme: light) {
+		filter: blur(3px) invert();
+	}
+}
+.content > main {
+	flex: 1;
+}
+
+.quote {
+	color: rgb(180, 180, 180);
+	font-style: italic;
+	text-align: center;
+}

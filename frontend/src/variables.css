@@ -1,0 +1,87 @@
+:root {
+	--base-hue: 0;
+	--base-saturation: 0%;
+	--base-lightness: 70%;
+
+	--contrast: 0;
+
+	--text-primary: hsl(0, 0%, 0%);
+	--text-secondary: hsl(0, 0%, 15%);
+
+	--bg: hsl(var(--base-hue), var(--base-saturation), var(--base-lightness));
+	--bg-dimmed: hsl(
+		var(--base-hue),
+		var(--base-saturation),
+		calc(var(--base-lightness) + 3%)
+	);
+
+	--hsl-primary-1: hsl(
+		var(--base-hue),
+		var(--base-saturation),
+		calc(var(--base-lightness) + 5%)
+	);
+	--hsl-primary-2: hsl(
+		var(--base-hue),
+		calc(var(--base-saturation) + 5%),
+		calc(var(--base-lightness) + 10%)
+	);
+	--hsl-primary-3: hsl(
+		var(--base-hue),
+		calc(var(--base-saturation) + 10%),
+		calc(var(--base-lightness) + 15%)
+	);
+	--hsl-primary-1-hover: hsl(
+		var(--base-hue),
+		var(--base-saturation),
+		var(--base-lightness)
+	);
+	--hsl-primary-2-hover: hsl(
+		var(--base-hue),
+		calc(var(--base-saturation) + 5%),
+		calc(var(--base-lightness) + 10%)
+	);
+
+	--secondary-hue: 333;
+	--secondary-saturation: 30%;
+	--secondary-lightness: 30%;
+
+	--hsl-secondary-1: hsl(
+		var(--secondary-hue),
+		var(--secondary-saturation),
+		var(--secondary-lightness)
+	);
+
+	--shadow: hsl(0, 0%, 100%);
+
+	--osu: hsl(333, 100%, 70%);
+	--taiko: hsl(120, 50%, 60%);
+	--fruits: hsl(200, 100%, 70%);
+	--mania: hsl(267, 100%, 70%);
+
+	--diamond: 191, 100%, 86%;
+	--gold: 191, 100%, 86%;
+	--silver: 191, 100%, 86%;
+	--bronze: 191, 100%, 86%;
+
+	--score-geki: hsl(300, 100%, 50%);
+	--score-300: hsl(194, 76%, 54%);
+	--score-katu: hsl(156, 100%, 50%);
+	--score-100: hsl(48, 89%, 60%);
+	--score-50: hsl(39, 100%, 50%);
+	--score-miss: hsl(0, 100%, 71%);
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--base-hue: 231;
+		--base-saturation: 14%;
+		--base-lightness: 10%;
+
+		--contrast: 1;
+
+		--text-primary: hsl(0, 0%, 100%);
+		--text-secondary: hsl(0, 0%, 85%);
+
+		--shadow: hsl(0, 0%, 0%);
+	}
+}
